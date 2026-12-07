@@ -1,0 +1,7 @@
+Aim:To write a C program to multiply two matrices using multidimensional arrays. 
+Concept used: 
+•	Two-dimensional arrays 
+•	Nested for loops 
+•	Matrix multiplication 
+•	Conditional statements (if) 
+•	Array indexing 

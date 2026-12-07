@@ -1,0 +1,7 @@
+Aim: To write a C program using arrays to find the transpose of a matrix. 
+Concept used: 
+•	Two-dimensional arrays 
+•	Nested for loops 
+•	Matrix row and column indexing 
+•	Swapping row and column positions using transpose[j][i] = a[i][j] 
+•	Input/output using scanf() and printf() 

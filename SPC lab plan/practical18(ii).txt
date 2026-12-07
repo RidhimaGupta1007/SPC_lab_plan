@@ -1,0 +1,6 @@
+(b)sum of even n numbers Concept used: 
+•	for loop 
+•	Variables 
+•	Addition operator 
+•	Increment by 2 (i += 2) 
+•	Accumulator variable (sum) 

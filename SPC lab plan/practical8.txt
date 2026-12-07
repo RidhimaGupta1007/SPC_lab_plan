@@ -1,0 +1,19 @@
+Aim: Write a program using the ternary operator to find the maximum of three numbers. 
+Perform type casting between int, float, and char types. 
+1. Concept Used: 
+Ternary Operator (?:) 
+The ternary operator is a short alternative to if-else. It checks a condition and returns one of two values. 
+Syntax: 
+•	If the condition is true, expression1 is executed. 
+•	If the condition is false, expression2 is executed. 
+For finding the maximum of three numbers: 
+Type Casting: 
+Type casting means converting one data type into another data type. 
+TYPE 	EXAMPLE 
+int to float  
+ 	(float)a 
+float to int  
+ 	(int) x 
+ char to int 	(int) ch 
+ int to char 	(char)n  
+ 

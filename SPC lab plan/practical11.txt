@@ -1,0 +1,7 @@
+Aim: 
+To write a C program using a while loop to calculate the sum of the first n natural numbers. 
+Concept Used: 
+•	while loop 
+•	Variables (n, i, sum) 
+•	Increment operator (i++) 
+•	Addition (sum = sum + i) 

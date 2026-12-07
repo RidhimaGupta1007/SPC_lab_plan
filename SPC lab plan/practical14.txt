@@ -1,0 +1,7 @@
+Aim: 
+To write a C program to generate and display the Fibonacci series up to n terms using a for loop. 
+Concept Used: 
+•	for loop 
+•	Variables 
+•	Addition 
+•	Increment operator (i++) 

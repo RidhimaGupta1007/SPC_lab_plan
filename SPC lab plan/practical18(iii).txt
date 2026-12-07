@@ -1,0 +1,6 @@
+(c) Program to demonstrate break, continue and goto in loops 
+Concept used: 
+•	break – Terminates the loop immediately when the condition is satisfied. 
+•	continue – Skips the current iteration and moves to the next iteration of the loop. 
+•	goto – Transfers program execution to a specified label. 
+•	Loops and conditional statements – Used to control program execution. 

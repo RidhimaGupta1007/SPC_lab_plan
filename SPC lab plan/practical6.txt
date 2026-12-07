@@ -1,0 +1,14 @@
+Aim: 
+To demonstrate different data types and type modifiers in C, print their sizes using sizeof(), and perform sample arithmetic operations. 
+Concept used: 
+Data types specify the kind of data a variable can store, while type modifiers change the range or properties of a data type. 
+Data Type / Modifier 	Description 
+int 	Stores whole numbers 
+float 	Stores decimal numbers 
+double 	Stores decimal numbers with higher precision 
+char 	Stores a single character 
+short 	Reduces the integer range 
+long 	Allows a larger integer range 
+signed 	Stores positive and negative values 
+unsigned 	Stores only non-negative values 
+ 

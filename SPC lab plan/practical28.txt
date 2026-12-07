@@ -1,0 +1,7 @@
+Aim:To write a C program to add two complex numbers using the concept of structures. 
+Concept used: 
+•	Structure (struct) 
+•	Structure variables 
+•	Member access operator (.) 
+•	Arithmetic operations 
+•	scanf() and printf() 

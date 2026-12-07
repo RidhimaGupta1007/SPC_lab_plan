@@ -1,0 +1,8 @@
+Aim:To write a menu-driven C program to demonstrate built-in string functions such as strlen(), strcat(), strcpy(), strcmp(), and strrev(). 
+Concept used: 
+•	String handling 
+•	string.h header file 
+•	switch statement 
+•	do-while loop 
+•	strlen(), strcat(), strcpy(), strcmp() 
+•	Character swapping for reversing a string 

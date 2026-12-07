@@ -1,0 +1,7 @@
+Aim:To write a C program to find all duplicate elements in a given array of integers. 
+Concept used: 
+1.	Read the size of the array. 
+2.	Input the array elements. 
+3.	Compare each element with the remaining elements. 
+4.	If an element occurs more than once, print it only once. 
+5.	Stop. 

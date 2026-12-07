@@ -1,0 +1,10 @@
+Aim:To write a C program to store and display the information of five employees using both concepts: 
+1.	Array of structures 
+2.	Array within a structure 
+Concept used: 
+•	Structures (struct) 
+•	Array of structures 
+•	Array inside a structure 
+•	Nested for loops 
+•	Structure member access using the dot (.) operator 
+•	scanf() and printf() 

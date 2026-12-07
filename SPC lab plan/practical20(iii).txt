@@ -1,0 +1,2 @@
+(c) Function to swap two numbers Concept used: 
+We use a temporary variable temp to store one number while exchanging the values. 

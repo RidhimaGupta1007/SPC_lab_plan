@@ -1,0 +1,7 @@
+To write a C program that calculates a student's grade based on marks using an if-else-if ladder and displays grade remarks using a switch-case statement. 
+Concept Used: 
+•	if-else-if ladder – to check marks and assign a grade. 
+•	switch-case – to display remarks according to the grade. 
+•	scanf() – to take marks as input. 
+•	printf() – to display the result. 
+•	break – to stop execution from continuing into the next case. 

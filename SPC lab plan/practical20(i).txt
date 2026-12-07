@@ -1,0 +1,8 @@
+Aim: user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers. 
+ 
+(a)Calculating Factorial Concept used: 
+Factorial means multiplying all numbers from 1 up to the given number. 
+•	fact = 1 initializes the result. 
+•	for loop runs from 1 to n. 
+•	fact = fact * i multiplies the current value. 
+•	return fact sends the result back to main(). 

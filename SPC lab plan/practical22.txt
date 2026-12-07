@@ -1,0 +1,9 @@
+ 
+Aim:To write a C program to store marks of students in an array and calculate their total, average, highest, and lowest marks. 
+Concept used: 
+An array stores multiple values of the same data type under a single name. 
+•	Marks[ ] stores the marks of students. 
+•	total calculates the sum of all marks. 
+•	average calculates the mean marks. 
+•	highest stores the maximum mark. 
+•	lowest stores the minimum mark. 

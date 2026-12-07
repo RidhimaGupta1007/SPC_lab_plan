@@ -1,0 +1,8 @@
+Aim :To write a C program to add two distances in feet and inches using the concept of structures. 
+Concept Used: 
+•	Structure (struct) 
+•	Structure variables 
+•	Member access operator (.) 
+•	Arithmetic operations 
+•	while loop 
+•	scanf() and printf() 

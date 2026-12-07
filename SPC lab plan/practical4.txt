@@ -1,0 +1,9 @@
+Aim: Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way. 
+Concept Used: 
+1.	Declaration of variables (char, int, float). 
+2.	Taking user input using scanf(). 
+3.	Displaying output using printf(). 
+4.	Using format specifiers (%s, %d, %f). 
+5.	Using variables to store user data. 
+6.	Basic arithmetic operations for calculating total and average marks. 
+7.	Newline character (\n) for formatting output. 

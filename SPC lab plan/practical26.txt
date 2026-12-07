@@ -1,0 +1,7 @@
+Aim:To implement a structure for storing student details, store multiple students in an array, and display their information. Concept used: 
+•	Structures (struct) 
+•	Array of structures 
+•	Character arrays (strings) 
+•	for loop 
+•	scanf() and printf() 
+•	Structure member access using the dot (.) operator 

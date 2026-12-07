@@ -1,0 +1,9 @@
+Aim: 
+Write a program to print the following patterns: a) Right angle triangle b) Right side triangle Concept used: 
+1.	Nested for loops – the outer loop controls the rows, while the inner loop controls the number of stars, numbers, or spaces printed in each row. 
+2.	Outer loop – controls how many rows are printed. 
+3.	Inner loop – controls how many characters are printed in each row. 
+4.	printf() – prints stars (*), numbers, or spaces. 
+5.	printf("\n") – moves the cursor to the next line after each row. 
+6.	Loop conditions – determine the number of times each loop executes. 
+7.	Increment operator (i++, j++) – increases the loop counter after each iteration

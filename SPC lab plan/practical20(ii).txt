@@ -1,0 +1,6 @@
+(b) Function to check prime number Concept used: 
+•	If n < 2, it is not prime. 
+•	The for loop checks divisors from 2 to n - 1. 
+•	n % i == 0 means the number is divisible by i. 
+•	If divisible, return 0 immediately indicates that it is not prime. 
+If no divisor is found, return 1 indicates that it is prime. 

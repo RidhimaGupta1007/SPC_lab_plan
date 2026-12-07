@@ -1,0 +1,10 @@
+Aim: Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly. 
+Concept: 
+Operators are symbols used to perform different operations on variables and values. 
+OPERATOR TYPE 	OPERATORS 	PURPOSE 
+Arithmetic 	+, -, *, /, % 	Mathematical calculations 
+Relational 	>, <, >=, <=, ==, != 	Compare two values 
+Logical 	&&, ||, ! 	Combine or reverse conditions 
+Assignment 	=, +=, -=, *=, /= 	Assign or update values 
+Increment/Decrement 	++, -- 	Increase or decrease by 1 
+Bitwise 	&, |, ^, ~, <<, >> 	Perform operations on bits 

@@ -1,0 +1,11 @@
+Aim: 
+To declare variables of different data types (int, float, char) and constants, assign values, print them, and experiment with naming conventions and scope. 
+Concept Used: 
+•	Variable: A named memory location used to store data whose value can change during program execution. 
+•	Constant: A fixed value that cannot be changed during program execution. 
+•	Data types: Define what type of data a variable stores. 
+Data TYPES 	STORES 	EXAMPLE 
+int 	Whole numbers 	20 
+float 	Decimal numbers 	85.5 
+char 	Single character 	‘A’ 
+const 	Fixed value(constant) 	Const int age = 18; 

@@ -1,0 +1,10 @@
+Aim: Write a C program to evaluate the following equations: 
+1.	V = u + at 
+2.	S = ut + \frac{1}{2}at^2 
+3.	T = 2a + sqrt{b} + 9c 
+4.	H = sqrt{b^2 + p^2} 
+ 1.Concept Used: • 	Arithmetic operators: +, -, *, / 
+•	Variables and data types (int, float) 
+•	User input using scanf() 
+•	Output using printf() 
+•	sqrt() function to calculate square root (using math.h) 

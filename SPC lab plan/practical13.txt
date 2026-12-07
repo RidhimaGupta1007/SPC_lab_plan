@@ -1,0 +1,8 @@
+Aim: 
+To write a C program to count the number of digits in a given number and print its reverse using a while loop.  
+Concept Used: 
+•	while loop 
+•	Modulus operator (%) – to extract the last digit. 
+•	Division operator (/) – to remove the last digit. 
+•	Increment operator (++) – to count the digits. 
+•	Arithmetic operations – to form the reversed number. 

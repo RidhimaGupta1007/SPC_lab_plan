@@ -1,0 +1,7 @@
+Aim:To study and implement different storage classes in C using auto, static, register, and extern variables. 
+Concept Used: 
+Storage classes in C define the scope, lifetime, and storage behavior of variables. 
+•	auto – A local variable created when a block or function starts and destroyed when it ends. It is the default for local variables. 
+•	static – A variable that retains its value between function calls. 
+•	register – A hint to the compiler to store a variable in a CPU register for faster access. The compiler may ignore this hint. 
+•	extern – Used to access a global variable declared elsewhere in the program. 

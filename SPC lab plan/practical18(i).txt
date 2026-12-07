@@ -1,0 +1,8 @@
+Aim:Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop. 
+ 
+(a)Program to print the first 10 Fibonacci numbers 
+Concepts Used: 
+•	for loop 
+•	Variables 
+•	Assignment operators • 	Arithmetic operators 
+•	Fibonacci series logic 

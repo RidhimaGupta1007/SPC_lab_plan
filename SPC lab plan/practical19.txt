@@ -1,0 +1,11 @@
+Aim:To write a C program to display all prime numbers between two intervals using a user-defined function. 
+ 
+Concept used: 
+1.	User-defined function – isPrime() is created to check whether a number is prime. 
+2.	Function calling – isPrime(i) calls the function for each number in the interval. 
+3.	for loop – Used to iterate through the interval and check numbers. 
+4.	if statement – Used to check whether a number is divisible by another number. 
+5.	Flag variable – flag stores the status of the number (prime or not prime). 
+6.	break statement – Terminates the loop when a divisor is found. 
+7.	return statement – Returns 1 if the number is prime and 0 if it is not. 
+8.	Modulus operator (%) – Used to check divisibility. 
